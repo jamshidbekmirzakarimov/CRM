@@ -106,7 +106,7 @@ export default function IllnessesSettings() {
   const role = localStorage.getItem("role"); // 🔥 ROLE OLISH
 
   return (
-    <div className="p-8 bg-gradient-to-br from-blue-50 to-white min-h-screenflex h-full flex-col bg-gradient-to-br from-blue-50 to-white p-6 md:p-8 overflow-hidden">
+    <div className="flex h-full flex-col bg-gradient-to-br from-blue-50 to-white p-6 md:p-8 overflow-hidden">
       <div className="flex flex-col gap-6 h-full">
         <div className="flex items-center justify-between">
           <div>
